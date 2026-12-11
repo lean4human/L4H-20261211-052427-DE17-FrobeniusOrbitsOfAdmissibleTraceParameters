@@ -24,6 +24,30 @@
           "value": "给出每个 Frobenius 幂在合格参数集合上的固定点数，从而得到每种轨道长度的重数。"
         }
       },
+      "review": {
+        "boundary_cases": "Dimension five is included. Iteration zero counts the whole admissible set, positive multiples of the dimension give the same total, and smaller fixed subfields are allowed. Zero is excluded by both the subtype predicate and the constant term of the reciprocal trace polynomial.",
+        "correspondence": {
+          "conclusion": "The target positively asserts all three obligations together. It requires a bijective description of the automorphisms, invariance of admissibility, and the exact fixed point count for every nonnegative Frobenius iterate.",
+          "correspondence": "The fixed polynomial enumerates the fixed subfield and the two trace polynomials filter its admissible elements. The common divisor degree encodes fixed point counts and thereby determines the orbit multiplicities.",
+          "definitions": "The admissible set consists of nonzero elements for which both absolute trace tests vanish. The action evaluates field automorphisms on those elements, and the two trace polynomials encode the two tests.",
+          "hypotheses": "Theorem Two dot Four considers every odd dimension of at least five and a finite field whose cardinality is two to that dimension. The target quantifies over such fields with the implied characteristic two made explicit.",
+          "reviewer": "site-review-EFaU4KctrlVO1OclP-7s1Yjc4GagZ2Blt4TJfMhaN3s",
+          "scope": "The action is on trace-family parameters in every allowed dimension. The source's separate question on parameter totals is recovered at the identity within this formulation, and the original reduced critical-point conjecture is a different proposition.",
+          "source_statement": "In the final paragraph of Section Eight, Bartoli and Stănică ask how many parameters satisfy both trace conditions and how field automorphisms act on them. The proposition addresses the expressly posed action subquestion."
+        },
+        "dependencies": "The source defines the trace family on page five. The correspondence uses the cyclic automorphism group of a finite field, its fixed subfields, compatibility of trace and inverse with automorphisms, and recovery of cyclic orbit counts from fixed points.",
+        "domains": "Parameters are elements of the finite field, with zero removed by the admissibility predicate. The polynomial coefficients lie in the field of two elements. Automorphisms are field equivalences of the ambient field.",
+        "evidence": {
+          "audit_sha256": "1550bdb15b8db60f6af192af12310ccb604bd9e0b213231dc919f6501c7e93db",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4171934aba0866db76cd414cab8dd855989892575159197a399db95877529a72"
+        },
+        "nonvacuity": "Finite fields of the required sizes exist. The authors' Appendix A lists ten admissible parameters in dimension five, and Corollary Six dot Four supplies admissible examples in every odd multiple of five.",
+        "preparer": "site-publication-213dce90b364d41cef1b89b4e9f5e15ea5c98e05",
+        "reviewer": "site-review-EFaU4KctrlVO1OclP-7s1Yjc4GagZ2Blt4TJfMhaN3s",
+        "source_sha256": "7f981e91cc73104301103bfcc4bec0664d1706764b1c0c77daf21aec8630044b",
+        "target_digest": "5142f8748731f03d7fbf7b11a8ca98942fb0ca711b89dc055792620b1f495c6e"
+      },
       "source": {
         "authors": [
           "Daniele Bartoli",
@@ -35,7 +59,7 @@
         "revision": "213dce90b364d41cef1b89b4e9f5e15ea5c98e05",
         "sha256": "7f981e91cc73104301103bfcc4bec0664d1706764b1c0c77daf21aec8630044b"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "5142f8748731f03d7fbf7b11a8ca98942fb0ca711b89dc055792620b1f495c6e"
     }
   }
