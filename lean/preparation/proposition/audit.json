@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Dimension five is included. The nonzero conjunct excludes zero even with totalized inversion in a field. The parameter one has trace one in odd dimension and is excluded.",
+      "clause": "field-and-admissibility",
+      "conclusion": "The Lean predicate accepts exactly nonzero parameters with zero absolute trace for both the parameter and its multiplicative inverse, as required for the trace family.",
+      "definitions": "The exponent in the absolute trace is two raised to the summation index, which runs from zero through the predecessor of the dimension. Admissibility is the conjunction of nonzero membership and the two trace equalities.",
+      "dependencies": "The two trace equalities live in the ambient field, where the prime subfield embeds injectively, so testing for zero is equivalent to testing in the prime subfield.",
+      "hypotheses": "The cardinality is two to the dimension and the characteristic is two. A field of the stated cardinality already has this characteristic, so the explicit instance preserves the domain.",
+      "nonvacuity": "The finite field exists for each allowed dimension. The paper lists ten members of the parameter set in dimension five and does not require this set to be nonempty in the proposition.",
+      "quantifiers": "For every odd dimension at least five, the target ranges over finite fields of the given cardinality. The trace and admissibility are defined for each field element.",
+      "scope_and_credit": "Bartoli and Stănică give the trace and parameter conditions on page five before and in Theorem Two dot Four. The theorem uses those conditions to construct the trace family.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index zero gives the identity, and the last index is the predecessor of the dimension. The iterate indexed by the dimension is the identity on this field.",
+      "clause": "automorphism-indexing",
+      "conclusion": "The first conjunct requires a bijective indexing and equality with the stated power map on the entire field. This specifies each automorphism and gives its action by restriction.",
+      "definitions": "A ring equivalence of the field with itself represents a field automorphism. The bounded index type contains zero through the predecessor of the dimension, and evaluation uses the corresponding iterate of squaring.",
+      "dependencies": "The standard finite field description identifies the cyclic automorphism group with the iterates of squaring. This supplies the interpretation of the claimed equivalence.",
+      "hypotheses": "The finite field has characteristic two and the specified cardinality. The indexing uses the ambient field and is independent of membership in the admissible subset.",
+      "nonvacuity": "The identity exists for every field, and the equivalence ranges over the full automorphism group even in a dimension whose admissible set might be empty.",
+      "quantifiers": "For each allowed field, an equivalence indexes every field automorphism by exactly one natural number strictly below the dimension, and the evaluation identity holds at every field element.",
+      "scope_and_credit": "The introduction defines Frobenius and its iterates. The conclusion asks how field automorphisms act on admissible parameters, and the frozen statement makes their indexing explicit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero is excluded on both sides. The identity preserves all members, and the inverse automorphism accounts for the reverse direction for any group element.",
+      "clause": "invariance",
+      "conclusion": "Membership of the image is equivalent to membership of the element. This gives preservation in both directions and allows the entire group to act on the parameter set.",
+      "definitions": "The action is evaluation of a field automorphism. Admissibility is the same nonzero and two trace conditions before and after applying that automorphism.",
+      "dependencies": "Field automorphisms preserve zero, commute with powers in the trace sum, and respect multiplicative inversion. Bijectivity reflects zero and supplies the reverse implication.",
+      "hypotheses": "The hypotheses are inherited from the ambient finite field. The target places no additional hypothesis on the element or the automorphism.",
+      "nonvacuity": "The property applies to the ten admissible dimension-five parameters recorded in Appendix A and still defines an action on the empty set in any dimension where it occurs.",
+      "quantifiers": "The membership equivalence ranges over every automorphism and every field element under the same dimension and cardinality hypotheses.",
+      "scope_and_credit": "The two zero tests are those of Bartoli and Stănică's trace family. The membership equivalence formalizes stability required to discuss the action asked for in their conclusion.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The final summand in the reciprocal trace polynomial has exponent zero and is the only constant term. Its value at zero is therefore one.",
+      "clause": "trace-polynomials",
+      "conclusion": "The first polynomial evaluates to the absolute trace. At a nonzero element the second is the inverse trace multiplied by the element to the largest trace exponent.",
+      "definitions": "The trace polynomial uses powers of the indeterminate with exponents that are powers of two. The reciprocal trace polynomial subtracts each such exponent from the largest one.",
+      "dependencies": "The coefficients are in the prime field, with its canonical embedding into the ambient characteristic-two field for evaluation. The two polynomial definitions use only the dimension.",
+      "hypotheses": "The lower bound on the dimension and the range of summation ensure that each difference of exponents is nonnegative, so natural subtraction has its ordinary integer meaning here.",
+      "nonvacuity": "The monomial exponents in each sum are distinct in the allowed range, and the reciprocal trace condition constrains the common roots while excluding zero.",
+      "quantifiers": "For each permitted dimension, the two polynomials are formed once over the field of two elements. Both sums use exactly the indices from zero up to the predecessor of the dimension.",
+      "scope_and_credit": "The absolute trace polynomial is stated before Theorem Two dot Four. The reciprocal trace polynomial is part of the frozen formulation of the two trace tests and of the requested action.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zeroth iterate fixes the full admissible set and has greatest common divisor of the dimension with zero equal to the dimension. The formula also covers proper fixed subfields and zero fixed points.",
+      "clause": "fixed-point-count",
+      "conclusion": "The equality gives the exact number of admissible fixed points as the natural degree of the common divisor of all three polynomials. Grouping the greatest common divisor in two steps preserves this degree.",
+      "definitions": "The fixed polynomial has exponent two raised to the greatest common divisor of the dimension and iterate, followed by subtraction of the indeterminate. The left side counts the subtype satisfying admissibility and the fixed point equality.",
+      "dependencies": "An iterate fixes the subfield whose cardinality is two raised to the greatest common divisor. The two other polynomials impose the trace conditions, and the reciprocal trace polynomial excludes zero.",
+      "hypotheses": "The field and parity hypotheses remain in force for each iterate. The earlier trace polynomials are over the field of two elements and are reused in the nested polynomial greatest common divisor.",
+      "nonvacuity": "The first polynomial is nonzero and squarefree, and it splits in the ambient field. The shared roots have multiplicity one, so degree measures actual cardinality.",
+      "quantifiers": "The equation holds for every nonnegative iterate, including numbers beyond the indexing range for distinct automorphisms. Its inputs are the finite field dimension and the iterate.",
+      "scope_and_credit": "The exact degree formula is the frozen representation of the action and its orbit data. The authors ask for the action in Section Eight and supply the definition of admissibility on page five.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At iterate one only length-one orbits could contribute. At the iterate indexed by the dimension every orbit contributes, yielding the same total as at the zeroth iterate. Nonoccurring lengths have multiplicity zero.",
+      "clause": "orbit-decomposition",
+      "conclusion": "The fixed point count at a divisor of the dimension is the sum of the orbit lengths times their multiplicities over the divisors of that iterate. Subtract the contributions from proper divisors and divide by the remaining length to recover each multiplicity.",
+      "definitions": "On the admissible set the generator is squaring. An orbit has length the least positive iterate returning any one of its members, and all members of that orbit share this period.",
+      "dependencies": "The recursive recovery is a general counting consequence for the action of a cyclic group. The Lean target supplies the generator and all the fixed point counts used by the recovery.",
+      "hypotheses": "The formula for the complete cyclic action uses the field automorphism indexing and stability from the preceding conjuncts. Orbit lengths divide the dimension because the Frobenius iterate indexed by the dimension is the identity.",
+      "nonvacuity": "This divisor relation determines every multiplicity recursively from explicit polynomial degrees, including when there are no length-one orbits or the admissible set is empty.",
+      "quantifiers": "For each positive divisor of the dimension, the manuscript reads off the fixed point count at that iterate. The Lean equation includes all such iterates, even the dimension itself.",
+      "scope_and_credit": "The final paragraph of the frozen mathematical statement explains how the formula gives the decomposition. The source asks for the action, and the orbit count recovery explains the chosen statement of that action.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The prime subfield consists of zero and one, both fixed by any field automorphism. Equality with zero in the subfield is preserved by its embedding into the ambient field.",
+      "clause": "prime-field-and-evaluation",
+      "conclusion": "The Lean types use ambient field equality for trace zero and a polynomial greatest common divisor over the field of two elements. These are the operations specified in the assumptions.",
+      "definitions": "The prime field is represented by integers modulo two for the polynomials. The trace is a sum evaluated in the ambient field, and a field automorphism acts by its application to a parameter.",
+      "dependencies": "Squaring the trace permutes the summands because the Frobenius iterate indexed by the dimension is the identity. Thus the trace lies in the prime subfield as the assumptions say.",
+      "hypotheses": "Characteristic two identifies the prime subfield with the two-element field. The fixed polynomial and both trace polynomials have coefficients in that two-element field.",
+      "nonvacuity": "The prime subfield is present in every field under consideration. Defining the coefficient field does not select a particular extension field representation or a basis.",
+      "quantifiers": "The prime subfield, evaluation action, and coefficient field in the assumptions are interpreted for every finite field and dimension quantified in the target.",
+      "scope_and_credit": "The paper states the trace codomain on page five. The evaluation action and the coefficient field for the fixed-point formula are made explicit in the frozen formulation.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4171934aba0866db76cd414cab8dd855989892575159197a399db95877529a72",
+  "repository": "lean4human/L4H-20261211-052427-DE17-FrobeniusOrbitsOfAdmissibleTraceParameters",
+  "reviewer_operation": "site-review-EFaU4KctrlVO1OclP-7s1Yjc4GagZ2Blt4TJfMhaN3s",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The third version of the paper explicitly asks about the action of field automorphisms on the trace-family parameters in Section Eight. Theorem Two dot Four and the preceding trace definition identify the field, dimension assumptions, and both admissibility tests. The frozen proposition expresses the requested action through the Frobenius indexing, stability of membership, and a fixed point formula valid for every nonnegative iterate. The formula is explicit in the dimension and the iterate. For each divisor of the dimension the associated fixed point count determines the corresponding orbit count after the contributions from smaller divisors have been removed. Thus the target supplies the action and orbit data requested in the source. The prior five-dimensional critical-point counterexample and the appendix computations establish their separate stated results. The proof obligation here concerns all allowed dimensions.",
+  "source_digest": "7f981e91cc73104301103bfcc4bec0664d1706764b1c0c77daf21aec8630044b",
+  "target_id": "proposition"
+}
