@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-052427-DE17-FrobeniusOrbitsOfAdmissibleTraceParameters",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every odd integer $m\\ge 5$, let $K=\\mathbb F_{2^m}$ and $T_m(x)=\\sum_{i=0}^{m-1}x^{2^i}$. Let\n$$\nS_m=\\{w\\in K^\\times:T_m(w)=T_m(w^{-1})=0\\}.\n$$\nDetermine the action of the field automorphisms of $K$ on $S_m$. Show that they are indexed bijectively by $0\\le j<m$ via $w\\mapsto w^{2^j}$, and that they preserve $S_m$. Determine the orbit decomposition by establishing the following fixed-point formula for every integer $j\\ge 0$. Define polynomials over $\\mathbb F_2$ by\n$$\nL_m(X)=\\sum_{i=0}^{m-1}X^{2^i},\n\\qquad\nR_m(X)=\\sum_{i=0}^{m-1}X^{2^{m-1}-2^i}.\n$$\nWith $d=\\gcd(m,j)$, establish\n$$\n\\bigl|\\{w\\in S_m:w^{2^j}=w\\}\\bigr|\n=\\deg \\gcd\\bigl(X^{2^d}-X,L_m(X),R_m(X)\\bigr).\n$$\nFor each divisor $e$ of $m$, the fixed-point count for $j=e$ is the sum over divisors $r\\mid e$ of $r$ times the number of Frobenius orbits of length $r$. The fixed-point formula therefore determines the number of orbits of every length.",
+          "title": "Frobenius orbits of admissible trace parameters",
+          "value": "Counts the admissible parameters fixed by each Frobenius power and gives the number of orbits of every length."
+        },
+        "zh": {
+          "statement": "对每个奇整数 $m\\ge 5$，令 $K=\\mathbb F_{2^m}$，$T_m(x)=\\sum_{i=0}^{m-1}x^{2^i}$。令\n$$\nS_m=\\{w\\in K^\\times:T_m(w)=T_m(w^{-1})=0\\}.\n$$\n确定 $K$ 的域自同构在 $S_m$ 上的作用。证明所有域自同构由 $0\\le j<m$ 通过 $w\\mapsto w^{2^j}$ 一一给出，并保持 $S_m$。对每个整数 $j\\ge 0$，建立下列固定点公式以确定轨道分解。在 $\\mathbb F_2$ 上定义多项式\n$$\nL_m(X)=\\sum_{i=0}^{m-1}X^{2^i},\n\\qquad\nR_m(X)=\\sum_{i=0}^{m-1}X^{2^{m-1}-2^i}.\n$$\n令 $d=\\gcd(m,j)$，证明\n$$\n\\bigl|\\{w\\in S_m:w^{2^j}=w\\}\\bigr|\n=\\deg \\gcd\\bigl(X^{2^d}-X,L_m(X),R_m(X)\\bigr).\n$$\n对 $m$ 的每个约数 $e$，取 $j=e$ 所得固定点数等于对所有约数 $r\\mid e$ 求和，每项为 $r$ 乘以长度为 $r$ 的 Frobenius 轨道数。因此，固定点公式确定了每种长度的轨道数。",
+          "title": "合格迹参数的 Frobenius 轨道",
+          "value": "给出每个 Frobenius 幂在合格参数集合上的固定点数，从而得到每种轨道长度的重数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Daniele Bartoli",
+          "Pantelimon Stănică"
+        ],
+        "locator": "Section Eight, Conclusion, page twenty-three, final paragraph.",
+        "path": "README.md",
+        "prior_credit": "Daniele Bartoli and Pantelimon Stănică posed the automorphism question in their conclusion and defined the trace family in Theorem Two dot Four.",
+        "revision": "213dce90b364d41cef1b89b4e9f5e15ea5c98e05",
+        "sha256": "7f981e91cc73104301103bfcc4bec0664d1706764b1c0c77daf21aec8630044b"
+      },
+      "state": "preparing",
+      "target_digest": "5142f8748731f03d7fbf7b11a8ca98942fb0ca711b89dc055792620b1f495c6e"
+    }
+  }
 }
